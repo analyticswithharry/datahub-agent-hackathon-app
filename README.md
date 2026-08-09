@@ -50,7 +50,7 @@ The app automatically prefers `OPENAI_*` variables when present, and falls back 
 This app now includes a lightweight local RAG pipeline:
 
 - **Train chunks** from project corpus (`docs`, `datasets`, workspace `documentation`, and `demo/rag-studio/docs` when present)
-- Persist index under `main-app/.rag/index.json`
+- Persist index under `.rag/index.json`
 - Retrieve top chunks per question and pass them to the LLM prompt for grounded responses
 
 ### UI flow
@@ -111,13 +111,13 @@ Security note: keep tokens in local env/secrets tooling and never commit them to
 - **Python / Java SDK**: best for bulk programmatic writes, ingestion, and automation.
 - **MCP server**: best when an agent should call structured tools like search, lineage, schema, and dataset query history.
 
-## Upstream references (local clones)
+## Upstream references
 
-- MCP server reference: `/Users/hemantkumarthapa/Desktop/datahub_agent/mcp-server-datahub-main`
-- DataHub docs source: `/Users/hemantkumarthapa/Desktop/datahub_agent/datahub-master`
-- DataHub skills source: `/Users/hemantkumarthapa/Desktop/datahub_agent/datahub-skills-main`
+- DataHub MCP server: https://github.com/acryldata/mcp-server-datahub
+- DataHub docs: https://docs.datahub.com/
+- DataHub project: https://github.com/datahub-project/datahub
 
-These are useful for validating tool behavior, auth setup, and agent workflow patterns during hackathon iteration.
+Use these public references to validate tool behavior, auth setup, and agent workflow patterns during hackathon iteration.
 
 ## Submission notes
 
