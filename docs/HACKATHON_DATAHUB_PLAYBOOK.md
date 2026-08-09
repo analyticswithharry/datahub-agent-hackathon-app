@@ -2,13 +2,13 @@
 
 This playbook aligns this project with official DataHub GraphQL, SDK, MCP, and hackathon resource guidance.
 
-## 0) Upstream references in this workspace
+## 0) Upstream references
 
-Use these local clones as the source of truth while building:
+Use these public sources as the source of truth while building:
 
-- MCP server source: `/Users/hemantkumarthapa/Desktop/datahub_agent/mcp-server-datahub-main`
-- DataHub core/docs source: `/Users/hemantkumarthapa/Desktop/datahub_agent/datahub-master`
-- DataHub skills source: `/Users/hemantkumarthapa/Desktop/datahub_agent/datahub-skills-main`
+- MCP server source: `https://github.com/acryldata/mcp-server-datahub`
+- DataHub core/docs source: `https://github.com/datahub-project/datahub`
+- DataHub skills source: `https://github.com/datahub-project/datahub/tree/master/metadata-ingestion-modules/datahub-graphql-core`
 
 What to learn from each:
 
@@ -32,11 +32,11 @@ Recommended quickstart:
 
 ## 2) Load sample metadata + lineage
 
-Use the datasets already present in this workspace:
+Use the datasets already present in this repository:
 
-- `/Users/hemantkumarthapa/Desktop/datahub_agent/main-app/datasets/nyc-taxi`
-- `/Users/hemantkumarthapa/Desktop/datahub_agent/main-app/datasets/healthcare`
-- `/Users/hemantkumarthapa/Desktop/datahub_agent/main-app/datasets/fiction-retail`
+- `./datasets/nyc-taxi`
+- `./datasets/healthcare`
+- `./datasets/fiction-retail`
 
 Per dataset, run:
 
@@ -50,9 +50,9 @@ Tip:
 - `healthcare` is best for data quality / circuit-breaker demos.
 - `fiction-retail` is best for broad analytics and joins.
 
-## 3) Configure `main-app` live mode
+## 3) Configure app live mode
 
-In `main-app/.env`:
+In `.env`:
 
 - `DATAHUB_MODE=live`
 - `DATAHUB_GRAPHQL_URL=http://localhost:8080/api/graphql` (or your cloud URL)
@@ -111,7 +111,7 @@ DataHub guidance is: **tools + instructions together**.
 
 Practical pattern for this workspace:
 
-1. Load one local dataset under `main-app/datasets`.
+1. Load one local dataset under `./datasets`.
 2. Use MCP read tools to identify trusted source assets and lineage.
 3. Run SQL generation grounded by DataHub metadata and dataset query history.
 4. Improve docs/tags/terms where confidence is low.
